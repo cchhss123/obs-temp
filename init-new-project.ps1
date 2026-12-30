@@ -257,6 +257,9 @@ Remove-Item -Path "$TargetDir\init-new-project.ps1" -Force -ErrorAction Silently
 if (Test-Path "$TargetDir\.git") {
     Remove-Item -Path "$TargetDir\.git" -Recurse -Force -ErrorAction SilentlyContinue
 }
+if (Test-Path "$TargetDir\README.template.md") {
+    Move-Item -Path "$TargetDir\README.template.md" -Destination "$TargetDir\README.md" -Force
+}
 
 # ==============================================================================
 # 5. 跨領域模板與選配資產複製/裁剪矩陣 (ADR-10 方案 A+)
