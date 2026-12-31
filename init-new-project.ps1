@@ -1,6 +1,6 @@
 ﻿<#
 .SYNOPSIS
-    一鍵從 obs-temp 建立全新專案的 Obsidian 知識庫 Vault（v2.3.0 跨領域多態性支援）。
+    一鍵從 obs-temp 建立全新專案的 Obsidian 知識庫 Vault（v2.4.1 跨領域多態性與雙 README 支援）。
 
 .DESCRIPTION
     複製 D:\_obs\obs-temp 至 D:\_obs\obs-<ProjectKey>，並自動依據開發領域動態生成資源表格、
@@ -234,7 +234,7 @@ $RepoTableMarkdown = $RepoTableLines -join "`r`n"
 # 3. 目錄檢查與資訊輸出
 # ==============================================================================
 Write-Host "==================================================" -ForegroundColor Cyan
-Write-Host "🚀 正在建立新專案知識庫 (obs-temp v2.4.0 基礎設施多領域擴充版)：" -ForegroundColor Green
+Write-Host "🚀 正在建立新專案知識庫 (obs-temp v2.4.1 跨領域多態與雙 README 版)：" -ForegroundColor Green
 Write-Host "   專案代號: $ProjectKey"
 Write-Host "   專案名稱: $ProjectName"
 Write-Host "   領域屬性: $Domain"

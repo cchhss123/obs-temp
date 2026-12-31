@@ -1,6 +1,6 @@
 # 🧠 obs-temp — 跨領域 Obsidian 專案知識庫樣版
 
-![Version](https://img.shields.io/badge/version-v2.4.0-blue)
+![Version](https://img.shields.io/badge/version-v2.4.1-blue)
 ![Domains](https://img.shields.io/badge/domains-Software%20%7C%20Business%20%7C%20Research%20%7C%20Infra-brightgreen)
 ![Obsidian](https://img.shields.io/badge/Obsidian-Vault%20Template-7C3AED)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B%20%7C%207%2B-5391FE)
@@ -41,6 +41,8 @@ graph LR
 
 ## 🚀 快速開始（一鍵開箱）
 
+### 方式 A：PowerShell 一鍵開箱（Windows）
+
 在 PowerShell 切換至本樣版目錄，執行 `init-new-project.ps1` 即可自動生成 `D:\_obs\obs-<ProjectKey>`（並自動將 [README.template.md](./README.template.md) 轉換為新專案首頁 `README.md`）：
 
 ```powershell
@@ -68,6 +70,12 @@ cd D:\_obs\obs-temp
 # 5. 基礎設施與雲端維運
 .\init-new-project.ps1 -ProjectKey "cloud-infra" -ProjectName "雲端高併發架構與維運" -Mode "infra"
 ```
+
+### 方式 B：AI 輔助跨平台開箱（推薦給 Claude / Antigravity、Mac 或無 D 槽電腦）
+
+1. 先建立一個統一的「知識庫根目錄」（例如 `D:\_obs`、`C:\_obs` 或 Mac 的 `~/obs`），用 **Claude / Antigravity** 開啟該目錄。
+2. 請 AI 自動執行 `git clone https://github.com/cchhss123/obs-temp.git` 至根目錄下，再依 `obs-temp/init-new-project.ps1` 對應領域規則，於**同層根目錄**產生新知識庫（例如 `obs-thesis`），並保持母模板 `obs-temp` 原樣供日後重複使用。
+3. 完整可直接複製貼上的 AI 對話範本，請見 [📖 專案使用指南](./專案使用指南.md) 第 2 節。
 
 ---
 
@@ -105,7 +113,7 @@ obs-temp/
 ## 📚 核心文件導覽
 
 - [📖 專案使用指南](./專案使用指南.md) — 設計哲學、開箱實戰、Antigravity 多工作區協作與 SOP
-- [📝 版本異動說明 (v2.4.0)](./版本異動說明.md) — 歷代版本功能新增、架構重構與資安強化紀錄
+- [📝 版本異動說明 (v2.4.1)](./版本異動說明.md) — 歷代版本功能新增、架構重構與資安強化紀錄
 - [📜 專案知識庫開發歷程](./專案知識庫開發歷程.md) — 系統演進脈絡、ADR 決策紀錄與反哺機制
 - [🧩 進階選配體系使用指南](./_docs/選配體系使用指南.md) — 軟體工程 4 大選配模組與跨領域模板導引
 - [🛠️ 輕量級工具庫說明](./_tools/README.md) — 純標準庫 Word/Excel 文字萃取與端點健康探測工具
